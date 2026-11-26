@@ -1,4 +1,4 @@
-# Hi, I'm [Kazuven] also known as Wai Phyo Oo
+# Hi, I'm Kazuven (Wai Phyo Oo)
 
 BSc Computer Science and Real-Time Interactive Simulation (RTIS) student at DigiPen Institute of Technology Singapore and the Singapore Institute of Technology (SIT), graduating October 2029. I design system architecture, graphics and serialization for real-time applications in C and C++.
 
@@ -6,29 +6,29 @@ I'm looking for real-time systems and graphics engineering internships in Singap
 
 ## What I work on
 
-- **System architecture:** [one line on what you design, e.g. how the grid, card and enemy turn systems connect]
-- **Graphics:** [one line on what you render and how]
-- **Serialization:** [one line on what you save and load, and in what format]
+- **System architecture:** [TODO: one line on what you design, e.g. how the grid, card and enemy turn systems connect]
+- **Graphics:** [TODO: one line on what you render and how]
+- **Serialization:** [TODO: one line on what you save and load, and in what format]
 
 ## Projects
 
 ### [Beyond The Nexus](https://github.com/TazerVN/GAM150)
 A grid-based strategy card game where players use cards to defeat enemies, inspired by Fire Emblem and Triangle Strategy. Built in a team of 2 (Jan 2026 to Apr 2026).
-- **My part:** [ECS system, Deck Shuffle/ Card draw]
-- **Key decision:** [your choice, and what you gave up for it]
-- **Result:** [one number: frame time, save file size, load time or card count]
+- **My part:** Entity component system (ECS), deck shuffle and card draw.
+- **Key decision:** [TODO: your choice, and what you gave up for it]
+- **Result:** [TODO: one number: frame time, save file size, load time or card count]
 
-### [ZomBAT](Need to ask permission)
-A zombie survival game where you play the last human, swinging a bat to hit waves of enemies and collecting powerups. Written in C by a team of [team size] (Sep 2025 to Nov 2025), my first game project.
-- **My part:** [collision, movement system, enemy spawning, enemy logic]
-- **Result:** [one number: enemies on screen, frame rate or build size]
-- **Try it:** [link to a build or video]
+### ZomBAT
+A zombie survival game where you play the last human, swinging a bat to hit waves of enemies and collecting powerups. Written in C by a team of 3 (Sep 2025 to Nov 2025), my first game project.
+- **My part:** Collision, movement system, enemy spawning, enemy logic.
+- **Result:** [TODO: one number: enemies on screen, frame rate or build size]
+- **Try it:** [TODO: link to a build or video, and link the repo only after you have permission]
 
 ## Skills
 
 - **Languages:** C++, C#, C, Excel VBA
 - **Areas:** system architecture, graphics, serialization, software development, project management
-- **Tools:** [only the ones you can talk about for ten minutes]
+- **Tools:** [TODO: only the ones you can talk about for ten minutes]
 
 ## Experience
 
@@ -39,5 +39,5 @@ A zombie survival game where you play the last human, swinging a bat to hit wave
 
 If you hire for real-time systems, graphics or engine programming and want an intern, I'd like to talk.
 
-- Email: [rviwaiphyo2021@gmail.com]
-- LinkedIn: [https://www.linkedin.com/in/wai-phyo-oo-dice/]
+- Email: [rviwaiphyo2021@gmail.com](mailto:rviwaiphyo2021@gmail.com)
+- LinkedIn: [linkedin.com/in/wai-phyo-oo-dice](https://www.linkedin.com/in/wai-phyo-oo-dice/)
