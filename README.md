@@ -10,7 +10,7 @@ I'm looking for real-time systems and graphics engineering internships in Singap
 A grid-based strategy card game where players use cards to defeat enemies, inspired by Fire Emblem and Triangle Strategy. Built in a team of 2 (Jan 2026 to Apr 2026).
 - **My part:** Entity component system (ECS), deck shuffle and card draw.
 
-### ZomBAT
+### ZomBAT(https://github.com/WaiPhyoOo-1432/ZomBAT)
 A zombie survival game where you play the last human, swinging a bat to hit waves of enemies and collecting powerups. Written in C by a team of 3 (Sep 2025 to Nov 2025), my first game project.
 - **My part:** Collision, movement system, enemy spawning, enemy logic.
 
