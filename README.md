@@ -4,31 +4,20 @@ BSc Computer Science and Real-Time Interactive Simulation (RTIS) student at Digi
 
 I'm looking for real-time systems and graphics engineering internships in Singapore.
 
-## What I work on
-
-- **System architecture:** [TODO: one line on what you design, e.g. how the grid, card and enemy turn systems connect]
-- **Graphics:** [TODO: one line on what you render and how]
-- **Serialization:** [TODO: one line on what you save and load, and in what format]
-
 ## Projects
 
 ### [Beyond The Nexus](https://github.com/TazerVN/GAM150)
 A grid-based strategy card game where players use cards to defeat enemies, inspired by Fire Emblem and Triangle Strategy. Built in a team of 2 (Jan 2026 to Apr 2026).
 - **My part:** Entity component system (ECS), deck shuffle and card draw.
-- **Key decision:** [TODO: your choice, and what you gave up for it]
-- **Result:** [TODO: one number: frame time, save file size, load time or card count]
 
 ### ZomBAT
 A zombie survival game where you play the last human, swinging a bat to hit waves of enemies and collecting powerups. Written in C by a team of 3 (Sep 2025 to Nov 2025), my first game project.
 - **My part:** Collision, movement system, enemy spawning, enemy logic.
-- **Result:** [TODO: one number: enemies on screen, frame rate or build size]
-- **Try it:** [TODO: link to a build or video, and link the repo only after you have permission]
 
 ## Skills
 
 - **Languages:** C++, C#, C, Excel VBA
 - **Areas:** system architecture, graphics, serialization, software development, project management
-- **Tools:** [TODO: only the ones you can talk about for ten minutes]
 
 ## Experience
 
